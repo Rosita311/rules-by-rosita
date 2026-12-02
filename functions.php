@@ -6,6 +6,7 @@ require_once get_template_directory() . '/inc/customizer.php';
 require_once get_template_directory() . '/inc/social-widget.php';
 require_once get_template_directory() . '/inc/comments.php';
 require_once get_template_directory() . '/inc/admin.php';
+require_once get_template_directory() . '/inc/author.php';
 
 /* Menu fallback without JS */
 function rules_by_rosita_is_menu_open(): bool {
