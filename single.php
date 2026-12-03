@@ -85,6 +85,12 @@ get_template_part('template-parts/accessibility-panel'); ?>
           ?>
         </div>
 
+        <?php if ( is_active_sidebar( 'after-post-widgets' ) ) : ?>
+    <div class="after-post">
+        <?php dynamic_sidebar( 'after-post-widgets' ); ?>
+    </div>
+<?php endif; ?>
+
         <?php
         $prev_post = get_previous_post();
         $next_post = get_next_post();

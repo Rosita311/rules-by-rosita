@@ -127,7 +127,7 @@ function rules_by_rosita_register_sidebars() {
     ) );
 
     register_sidebar( array(
-        'name'          => __( 'Footer-widgetgebied', 'rules-by-rosita' ),
+        'name'          => __( 'Footer widgetgebied', 'rules-by-rosita' ),
         'id'            => 'footer-widgets',
         'description'   => __( 'Voeg hier widgets toe die in de footer moeten worden weergegeven.', 'rules-by-rosita' ),
         'before_widget' => '<div id="%1$s" class="widget %2$s">',
@@ -135,6 +135,16 @@ function rules_by_rosita_register_sidebars() {
         'before_title'  => '<h2>',
         'after_title'   => '</h2>',
     ) );
+
+    register_sidebar( array(
+    'name'          => __( 'Bericht widgetgebied', 'rules-by-rosita' ),
+    'id'            => 'after-post-widgets',
+    'description'   => __( 'Voeg hier widgets toe die onder berichten moeten worden weergegeven.', 'rules-by-rosita' ),
+    'before_widget' => '<div id="%1$s" class="widget %2$s">',
+    'after_widget'  => '</div>',
+    'before_title'  => '<h2 class="widget-title">',
+    'after_title'   => '</h2>',
+) );
 }
 add_action( 'widgets_init', 'rules_by_rosita_register_sidebars' );
 
