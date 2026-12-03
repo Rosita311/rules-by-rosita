@@ -10,6 +10,36 @@
   "supports": {
     "html": false
   },
+  "attributes": {
+    "authorType": {
+      "type": "string",
+      "default": "user"
+    },
+    "userLink": {
+      "type": "string",
+      "default": "archive"
+    },
+    "aboutUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "guestName": {
+      "type": "string",
+      "default": ""
+    },
+    "guestPronouns": {
+      "type": "string",
+      "default": ""
+    },
+    "guestBio": {
+      "type": "string",
+      "default": ""
+    },
+    "guestUrl": {
+      "type": "string",
+      "default": ""
+    }
+  },
   "editorScript": "file:./index.js",
   "render": "file:./render.php"
 }
