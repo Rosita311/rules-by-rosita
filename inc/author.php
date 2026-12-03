@@ -17,6 +17,16 @@ function rules_by_rosita_author_box($user)
     </table>
 <?php
 }
-
 add_action('show_user_profile', 'rules_by_rosita_author_box');
 add_action('edit_user_profile', 'rules_by_rosita_author_box');
+
+function rules_by_rosita_save_pronouns($user_id)
+{
+    if (!current_user_can('edit_user', $user_id)) {
+        return;
+    }
+    $pronouns = sanitize_text_field($_POST['pronouns']);
+    update_user_meta($user_id, 'pronouns', $pronouns);
+}
+add_action('personal_options_update', 'rules_by_rosita_save_pronouns');
+add_action('edit_user_profile_update', 'rules_by_rosita_save_pronouns');
