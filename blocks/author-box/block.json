@@ -1,11 +1,11 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "rules-by-rosita/______",
-  "title": "______",
+  "name": "rules-by-rosita/author-box",
+  "title": "Auteur",
   "category": "widgets",
   "icon": "admin-users",
-  "description": "______",
+  "description": "Toont je naam, foto, voornaamwoorden en bio uit je profiel.",
   "textdomain": "rules-by-rosita",
   "supports": {
     "html": false
