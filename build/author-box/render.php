@@ -13,9 +13,9 @@ $bio = get_the_author_meta('description', $author_id);
     <?php echo get_avatar($author_id, 96, '', ''); ?>
     <p class="author-box__name"><?php echo esc_html(get_the_author_meta('display_name', $author_id)); ?>
     <?php if ($pronouns) : ?>
-        <span class="author-box__pronouns">(<?php echo esc_html($pronouns); ?>)</span></p>
-    <?php endif; ?>
-    <?php if ($bio) : ?>
-        <p class="author-box__bio"><?php echo esc_html($bio); ?>
+        <span class="author-box__pronouns">(<?php echo esc_html($pronouns); ?>)</span>
     <?php endif; ?></p>
+    <?php if ($bio) : ?>
+        <p class="author-box__bio"><?php echo esc_html($bio); ?></p>
+    <?php endif; ?>
 </div>
