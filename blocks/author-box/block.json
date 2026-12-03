@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rules-by-rosita/______",
+  "title": "______",
+  "category": "widgets",
+  "icon": "admin-users",
+  "description": "______",
+  "textdomain": "rules-by-rosita",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
