@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/Rosita311/rules-by-rosita#readme",
   "devDependencies": {
+    "@wordpress/scripts": "^37.3.0",
     "esbuild": "^0.28.0"
   },
   "dependencies": {
