@@ -30,3 +30,8 @@ function rules_by_rosita_save_pronouns($user_id)
 }
 add_action('personal_options_update', 'rules_by_rosita_save_pronouns');
 add_action('edit_user_profile_update', 'rules_by_rosita_save_pronouns');
+
+function rules_by_rosita_register_blocks() {
+    register_block_type( get_template_directory() . '/build/author-box' );
+}
+add_action( 'init', 'rules_by_rosita_register_blocks' );
