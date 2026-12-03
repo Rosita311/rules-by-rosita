@@ -11,7 +11,13 @@ registerBlockType(metadata.name, {
       <div {...blockProps}>
         <ServerSideRender
           block={metadata.name}
-          EmptyResponsePlaceholder={() => <p>Toont de auteur van het bericht op de site.</p>}
+          EmptyResponsePlaceholder={() => (
+            <Placeholder
+              icon="admin-users"
+              label={metadata.title}
+              instructions="Toont de auteur van het bericht op de site."
+            />
+          )}
         />
       </div>
     );
