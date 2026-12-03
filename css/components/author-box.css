@@ -1,0 +1,15 @@
+.wp-block-rules-by-rosita-author-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.wp-block-rules-by-rosita-author-box .avatar {
+    flex: 0 0 auto;        /* foto groeit en krimpt niet */
+    border-radius: 50%; /* rond? */
+}
+
+.author-box__text {
+    flex: 1 1 15rem;      /* groeit mee, maar wil minstens zo breed zijn */
+}

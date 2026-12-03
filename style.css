@@ -33,6 +33,7 @@ Requires PHP: 7.4
 @import "css/components/comments.css";
 @import "css/components/widgets.css";
 @import "css/components/prism.css";
+@import "css/components/author-box.css";
 
 /* Pages */
 @import "css/pages/page.css";
