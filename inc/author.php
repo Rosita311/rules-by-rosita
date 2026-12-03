@@ -25,7 +25,7 @@ function rules_by_rosita_save_pronouns($user_id)
     if (!current_user_can('edit_user', $user_id)) {
         return;
     }
-    $pronouns = sanitize_text_field($_POST['pronouns']);
+    $pronouns = sanitize_text_field(wp_unslash($_POST['pronouns']));
     update_user_meta($user_id, 'pronouns', $pronouns);
 }
 add_action('personal_options_update', 'rules_by_rosita_save_pronouns');
