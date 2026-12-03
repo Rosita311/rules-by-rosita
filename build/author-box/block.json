@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rules-by-rosita/author-box",
+  "title": "Auteur",
+  "category": "widgets",
+  "icon": "admin-users",
+  "description": "Toont je naam, foto, voornaamwoorden en bio uit je profiel.",
+  "textdomain": "rules-by-rosita",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

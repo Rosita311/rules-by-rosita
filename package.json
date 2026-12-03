@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "esbuild js/src/main.js --bundle --outfile=js/script.js --minify",
-    "dev": "esbuild js/src/main.js --bundle --outfile=js/script.js --watch"
+    "dev": "esbuild js/src/main.js --bundle --outfile=js/script.js --watch",
+    "build:blocks": "wp-scripts build --webpack-src-dir=blocks --output-path=build"
   },
   "repository": {
     "type": "git",
@@ -14,7 +15,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/Rosita311/rules-by-rosita/issues"
   },
