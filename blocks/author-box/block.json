@@ -17,7 +17,8 @@
     "guestName": { "type": "string", "default": "" },
     "guestPronouns": { "type": "string", "default": "" },
     "guestBio": { "type": "string", "default": "" },
-    "guestUrl": { "type": "string", "default": "" }
+    "guestUrl": { "type": "string", "default": "" },
+    "linkText": { "type": "string", "default": "" }
   },
   "editorScript": "file:./index.js",
   "render": "file:./render.php"
