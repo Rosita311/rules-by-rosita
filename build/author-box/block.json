@@ -5,7 +5,7 @@
   "title": "Auteur",
   "category": "widgets",
   "icon": "admin-users",
-  "description": "Toont je naam, foto, voornaamwoorden en bio uit je profiel.",
+  "description": "Toont je naam, foto, voornaamwoorden en bio.",
   "textdomain": "rules-by-rosita",
   "supports": {
     "html": false
@@ -36,6 +36,10 @@
       "default": ""
     },
     "guestUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "linkText": {
       "type": "string",
       "default": ""
     }
