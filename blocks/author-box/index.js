@@ -79,8 +79,8 @@ registerBlockType(metadata.name, {
             <TextControl
               label="Linktekst"
               help="Beschrijf waar de link heen gaat. Laat leeg voor een automatische tekst."
-              value={attributes.______}
-              onChange={(value) => setAttributes({ ______: value })}
+              value={attributes.linkText}
+              onChange={(value) => setAttributes({ linkText: value })}
             />
           </PanelBody>
         </InspectorControls>
