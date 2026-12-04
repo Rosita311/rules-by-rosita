@@ -1,5 +1,9 @@
 import { registerBlockType } from "@wordpress/blocks";
-import { InspectorControls, useBlockProps, URLInput } from "@wordpress/block-editor";
+import {
+  InspectorControls,
+  URLInput,
+  useBlockProps,
+} from "@wordpress/block-editor";
 import ServerSideRender from "@wordpress/server-side-render";
 import {
   Placeholder,
@@ -32,17 +36,16 @@ registerBlockType(metadata.name, {
                   label="Link naar"
                   value={attributes.userLink}
                   options={[
-                    { label: "Archief (alle berichten)", value: "archive" },
-                    { label: "Over-mij-pagina", value: "about" },
+                    { label: "Alle berichten", value: "archive" },
+                    { label: "Pagina, bericht of URL", value: "about" },
                   ]}
                   onChange={(value) => setAttributes({ userLink: value })}
                 />
                 {attributes.userLink === "about" && (
-                  <TextControl
-                    label="Adres van de over-mij-pagina"
-                    type="url"
+                  <URLInput
+                    label="Zoek een pagina of bericht, of plak een URL"
                     value={attributes.aboutUrl}
-                    onChange={(value) => setAttributes({ aboutUrl: value })}
+                    onChange={(url) => setAttributes({ aboutUrl: url })}
                   />
                 )}
               </>
@@ -73,6 +76,12 @@ registerBlockType(metadata.name, {
                 />
               </>
             )}
+            <TextControl
+              label="Linktekst"
+              help="Beschrijf waar de link heen gaat. Laat leeg voor een automatische tekst."
+              value={attributes.______}
+              onChange={(value) => setAttributes({ ______: value })}
+            />
           </PanelBody>
         </InspectorControls>
 
